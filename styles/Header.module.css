@@ -1,0 +1,14 @@
+.header{background:rgba(255,255,255,0.8);backdrop-filter:blur(6px);position:sticky;top:0;z-index:60;border-bottom:1px solid rgba(15,23,42,0.04)}
+.inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:12px 20px}
+.brand a{display:inline-block;text-decoration:none;font-weight:700;color:rgba(15,23,42,0.9)}
+.logoAccent{background:linear-gradient(90deg,#00b894,#008060);-webkit-background-clip:text;-webkit-text-fill-color:transparent;font-weight:800}
+.nav{display:flex;gap:20px;align-items:center}
+.nav a{color:rgba(15,23,42,0.8);padding:8px 12px;border-radius:8px;transition:all .18s}
+.nav a:hover{background:rgba(0,128,96,0.06);color:var(--brand)}
+.hamburger{display:none;background:transparent;border:0;padding:8px;border-radius:8px}
+.bar{width:22px;height:2px;background:#0f172a;display:block;margin:4px 0;border-radius:2px;transition:all .2s}
+@media(max-width:768px){
+  .nav{position:fixed;right:16px;top:68px;background:white;flex-direction:column;gap:12px;padding:12px;border-radius:10px;box-shadow:0 8px 30px rgba(15,23,42,0.08);display:none}
+  .nav.open{display:flex}
+  .hamburger{display:block}
+}
